@@ -1,0 +1,2 @@
+# The Graphviz dot executable must also be available on PATH.
+graphviz==0.21
